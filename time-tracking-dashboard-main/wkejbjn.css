@@ -1,0 +1,47 @@
+body {
+    background-color: hsl(226, 43%, 10%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.gridcontainer div {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-area: "";
+}
+
+.profile {
+    width: 300px;
+    background-color: hsl(235, 46%, 20%);
+    border-radius: 20px;
+    grid-area: profile;
+}
+
+.profile img {
+    width: 30%;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.profile p {
+    margin: 0;
+}
+
+.profile h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+.profiletop {
+    background-color: hsl(246, 80%, 60%);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.profile-options {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 100px;
+    justify-content: space-around;
+}
